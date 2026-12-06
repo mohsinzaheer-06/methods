@@ -1,5 +1,5 @@
-print("Hello World")
-print(7676)
+#print("Hello World")
+#print(7676)
 # print("Confedential information")
 a = 25
 b = 74
